@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple task manager by Rishabh Rawat.">
+  <title>Daily Tasks | Rishabh Rawat</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Daily Tasks home">RR<span>.</span></a>
+      <span class="top-label">PERSONAL TASK MANAGER</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">A LITTLE PROGRESS EVERY DAY</p>
+      <h1>Make today <span>count.</span></h1>
+      <p class="subtitle">Add your tasks, keep track of what matters, and make progress one step at a time.</p>
+    </section>
+
+    <section class="task-panel" aria-labelledby="tasks-heading">
+      <form id="form" class="task-form">
+        <label class="sr-only" for="text">Enter a task</label>
+        <input id="text" name="text" type="text" maxlength="120" placeholder="What do you need to do?" autocomplete="off">
+        <button type="submit">Add task <span aria-hidden="true">＋</span></button>
+      </form>
+
+      <div class="list-heading">
+        <div>
+          <h2 id="tasks-heading">Your tasks</h2>
+          <p id="count" aria-live="polite">0 tasks left</p>
+        </div>
+        <button id="clear-completed" class="clear-button" type="button">Clear completed</button>
+      </div>
+
+      <nav class="filters" aria-label="Filter tasks">
+        <button class="filter active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-filter="active" aria-pressed="false">Active</button>
+        <button class="filter" type="button" data-filter="done" aria-pressed="false">Completed</button>
+      </nav>
+
+      <ul id="list" class="task-list" aria-live="polite"></ul>
+      <p id="empty" class="empty-state">Nothing here yet. Add your first task above.</p>
+    </section>
+
+    <footer class="footer">
+      <span>Built by <strong>Rishabh Rawat</strong></span>
+      <span>Your tasks stay in this browser.</span>
+    </footer>
+  </main>
+</body>
+</html>
